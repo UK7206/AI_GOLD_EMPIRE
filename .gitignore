@@ -1,0 +1,18 @@
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+
+# Large local MT5 historical cache (regenerated via data_collector.py)
+data/
+
+# Runtime logs, locks, and state files
+logs/
+*.log
+*.lock
+
+# Secrets / environment overrides
+.env
+.env.*
